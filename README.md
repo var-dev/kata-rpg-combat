@@ -1,0 +1,1 @@
+all credit to https://github.com/belen-albeza/kata-rpg-combat-ts
